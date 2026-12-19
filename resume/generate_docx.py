@@ -152,7 +152,7 @@ def build():
             "Artificial Intelligence and Machine Learning: ",
             "Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Chatbots, "
             "Conversational AI, Prompt Engineering, Tool Use, API Grounding, Local Inference, "
-            "Ollama, Applied NLP",
+            "Ollama, YOLO, Applied NLP",
         ),
         (
             "Data Engineering: ",
@@ -262,6 +262,22 @@ def build():
     ]:
         bullet(doc, t)
 
+    project_header(doc, "Cue | react-gen | Personal Project")
+    for t in [
+        "Built a Next.js web prototype that turns one sentence and a style into a square reaction image.",
+        "Calls Flux through Pollinations, and falls back to a caption graphic if the image call is slow or unavailable.",
+        "Repository: https://github.com/abhijitkumar39/react-gen",
+    ]:
+        bullet(doc, t)
+
+    project_header(doc, "Watchful AI | Personal Project, in progress")
+    for t in [
+        "Built the webcam path and local YOLO detection that tracks whether a person, a dog, or a cat is visible.",
+        "Keeps camera frames on the machine. Natural-language instructions are the next phase and are not built yet.",
+        "Repository: https://github.com/abhijitkumar39/watchful-ai",
+    ]:
+        bullet(doc, t)
+
     project_header(doc, "AI Portfolio Website | https://abhijitkumar.dev")
     for t in [
         "Product narrative site documenting Visa Go, scrape-to-RAG pipelines, and personal LLM assistant for hiring managers and technical interviewers.",
@@ -274,7 +290,8 @@ def build():
     body(doc, "CGPA: 7.8 / 10.0", size=10.5, after=2)
 
     heading(doc, "Certifications")
-    body(doc, "Claude Certified Developer – Foundations", size=10.5, after=2)
+    body(doc, "Claude Certified Developer – Foundations | Anthropic | Issued November 2026", size=10.5, after=1)
+    body(doc, "https://www.credly.com/badges/434e0531-d4c6-4ba6-96c7-4f09d31fa7ea/public_url", size=10.5, after=2)
 
     heading(doc, "Additional Information")
     for t in [

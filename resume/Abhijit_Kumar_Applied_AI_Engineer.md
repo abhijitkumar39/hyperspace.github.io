@@ -11,7 +11,7 @@ SUMMARY
 Applied AI and software engineer with 6+ years of experience building production large language model (LLM) applications, retrieval-augmented generation (RAG) systems, chatbots, data pipelines, and backend APIs. Delivered tool-augmented conversational AI for Visa Go at Trantor supporting approximately 30,000 FIFA World Cup 2026 sponsored guests. Previously led scrape-to-ETL-to-LLM training and RAG pipelines at Way.com, and shipped LLM inventory optimization with RAG at DecisionPoint. Strong in Python, Scrapy, MongoDB, ETL, API integrations, chatbot development, and grounding model answers in proprietary data and live tools. Seeking Applied AI Engineer, LLM Engineer, AI Backend Engineer, Conversational AI Engineer, or Machine Learning Engineer (Applied) roles.
 
 CORE SKILLS
-Artificial Intelligence and Machine Learning: Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Chatbots, Conversational AI, Prompt Engineering, Tool Use, API Grounding, Local Inference, Ollama, Applied NLP
+Artificial Intelligence and Machine Learning: Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Chatbots, Conversational AI, Prompt Engineering, Tool Use, API Grounding, Local Inference, Ollama, YOLO, Applied NLP
 Data Engineering: Python, Scrapy, Web Scraping, ETL Pipelines, Data Cleaning, Data Quality, Scheduled Jobs, MongoDB, SQLite
 Backend and APIs: REST APIs, Backend Development, SerpAPI, Booking.com API, Google Places API, Weather APIs, Telegram Bot API
 AI Product Delivery: Production AI Systems, Enterprise AI, Inventory Optimization, Guest Logistics, Self-Hosted LLM Deployment, Tailscale
@@ -78,6 +78,16 @@ Personal Reminder Assistant | Telegram + Ollama Local LLM | Personal Project
 - Implemented natural language reminder extraction, SQLite persistence, and confirmation replies.
 - Repository: https://github.com/abhijitkumar39/personal-reminder-assistant
 
+Cue | react-gen | Personal Project
+- Built a Next.js web prototype that turns one sentence and a style into a square reaction image.
+- Calls Flux through Pollinations, and falls back to a caption graphic if the image call is slow or unavailable.
+- Repository: https://github.com/abhijitkumar39/react-gen
+
+Watchful AI | Personal Project, in progress
+- Built the webcam path and local YOLO detection that tracks whether a person, a dog, or a cat is visible.
+- Keeps camera frames on the machine. Natural-language instructions are the next phase and are not built yet.
+- Repository: https://github.com/abhijitkumar39/watchful-ai
+
 AI Portfolio Website | https://abhijitkumar.dev
 - Product narrative site documenting Visa Go, scrape-to-RAG pipelines, and personal LLM assistant for hiring managers and technical interviewers.
 
@@ -87,7 +97,8 @@ Punjab Technical University | 2014 – 2019
 CGPA: 7.8 / 10.0
 
 CERTIFICATIONS
-Claude Certified Developer – Foundations
+Claude Certified Developer – Foundations | Anthropic | Issued November 2026
+Credential: https://www.credly.com/badges/434e0531-d4c6-4ba6-96c7-4f09d31fa7ea/public_url
 
 ADDITIONAL INFORMATION
 - Location: Bengaluru, India

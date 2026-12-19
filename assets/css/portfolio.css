@@ -187,6 +187,44 @@ h1 em {
 	color: var(--accent);
 }
 
+.cred {
+	margin: 0.55rem 0 0;
+	font-family: var(--mono);
+	font-size: 0.78rem;
+	letter-spacing: 0.02em;
+	color: var(--muted);
+}
+
+.cred a { color: var(--lime); }
+
+.ai-projects {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1rem;
+}
+
+.ai-project {
+	display: flex;
+	flex-direction: column;
+	padding: 1.4rem;
+	background: var(--card);
+	border: 1px solid var(--line);
+	border-radius: 24px;
+}
+
+.ai-project h3 {
+	margin: 0.2rem 0 0.7rem;
+	font-family: var(--serif);
+	font-weight: 400;
+	font-size: 2rem;
+}
+
+.ai-project p { margin: 0 0 0.8rem; color: var(--muted); }
+
+.ai-project .chips { margin-top: auto; }
+
+.ai-project .btn { margin-top: 1rem; }
+
 .role {
 	margin: 1.4rem 0 0.4rem;
 	font-family: var(--serif);
@@ -839,7 +877,8 @@ h1 em {
 
 	.switcher,
 	.brand-grid,
-	.beats { grid-template-columns: 1fr; }
+	.beats,
+	.ai-projects { grid-template-columns: 1fr; }
 
 	.switcher-tabs {
 		flex-direction: row;
